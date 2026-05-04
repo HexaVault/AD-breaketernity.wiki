@@ -1,5 +1,5 @@
 Break Eternity supports automatic deployment to GitHub Pages.
-You can update either on each commit or whether you run the workflow.
+You can update either on each commit or when you run the workflow.
 
 Here is what you need to do to enable it:
 1. Go to your GitHub repo.
@@ -8,7 +8,7 @@ Here is what you need to do to enable it:
 <img width="690" height="301" alt="image" src="https://github.com/user-attachments/assets/13a10342-9650-487b-8903-18d9b4be6bbb" />
 
 4. Go to "Settings".
-5. On the left, click on "Actions", then in the dropdown click on "General".
+5. On the left, click on "Actions", then in the dropdown select "General".
 6. Scroll down until you see "Workflow Permissions".
 7. Click "Read and write permissions" and save.
 <img width="770" height="210" alt="image" src="https://github.com/user-attachments/assets/0d243e22-3391-4d00-807e-17b9d37a300f" />
