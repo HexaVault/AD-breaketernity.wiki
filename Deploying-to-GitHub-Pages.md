@@ -1,5 +1,5 @@
 Break Eternity supports automatic deployment to GitHub Pages.
-It updates your page on every commit automatically!
+You can update either on each commit or whether you run the workflow.
 
 Here is what you need to do to enable it:
 1. Go to your GitHub repo.
@@ -13,7 +13,10 @@ Here is what you need to do to enable it:
 7. Click "Read and write permissions" and save.
 <img width="770" height="210" alt="image" src="https://github.com/user-attachments/assets/0d243e22-3391-4d00-807e-17b9d37a300f" />
 
-8. Push a commit.
+8. By default, the workflow will deploy on each commit. To disable that, remove these three lines:
+<img width="221" height="113" alt="image" src="https://github.com/user-attachments/assets/c501fb25-b793-4598-9e72-b795217de49c" />
+
+9. Push a commit.
 9. After a while, a `gh-pages` branch should be created.
 <img width="309" height="113" alt="image" src="https://github.com/user-attachments/assets/4d65e27e-a975-4da0-9e83-1ccf38d5f601" />
 
