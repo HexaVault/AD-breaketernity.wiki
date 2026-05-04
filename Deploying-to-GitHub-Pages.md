@@ -16,7 +16,10 @@ Here is what you need to do to enable it:
 8. By default, the workflow will deploy on each commit. To disable that, remove these three lines:
 <img width="221" height="113" alt="image" src="https://github.com/user-attachments/assets/c501fb25-b793-4598-9e72-b795217de49c" />
 
-9. Push a commit.
+* If you want to run the workflow manually, go to the "Manual deployment" page for instructions on how to run the workflow and come back here once you've ran it at least once.
+
+* If not, push a commit.
+
 9. After a while, a `gh-pages` branch should be created.
 <img width="309" height="113" alt="image" src="https://github.com/user-attachments/assets/4d65e27e-a975-4da0-9e83-1ccf38d5f601" />
 
@@ -27,4 +30,4 @@ Here is what you need to do to enable it:
 <img width="718" height="233" alt="image" src="https://github.com/user-attachments/assets/63b988ef-381c-4969-81f6-e75dc7c215db" />
 
 
-This will begin the first deployment of your mod. Now after every commit, your site will be updated!
+This will begin the first deployment of your mod!
