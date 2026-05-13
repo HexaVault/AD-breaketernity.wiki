@@ -13,7 +13,7 @@ Here is what you need to do to enable it:
 7. Click "Read and write permissions" and save.
 <img width="770" height="210" alt="image" src="https://github.com/user-attachments/assets/0d243e22-3391-4d00-807e-17b9d37a300f" />
 
-8. By default, the workflow will deploy on each commit. To disable that, remove these three lines:
+8. By default, the workflow will deploy on each commit. To disable that, remove these three lines from the `.github/deploy.yml` file:
 <img width="221" height="113" alt="image" src="https://github.com/user-attachments/assets/c501fb25-b793-4598-9e72-b795217de49c" />
 
 * If you want to run the workflow manually, go to the "Manual deployment" page for instructions on how to run the workflow and come back here once you've ran it at least once.
